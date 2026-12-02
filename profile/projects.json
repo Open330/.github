@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-01T14:26:20Z",
+  "generated_at": "2026-12-02T20:15:31Z",
   "projects": [
     {
       "created_at": "2026-04-24T07:46:01Z",
       "description": "Know which tmux coding agent is waiting on you — and jump to it. Works with the Claude Code, Codex, and Antigravity CLI sessions you already run. No wrapper, no new terminal.",
       "homepage": "https://open330.github.io/tend/",
       "language": "Rust",
-      "latest_release": "v0.10.48",
+      "latest_release": "v0.10.51",
       "name": "tend",
-      "pushed_at": "2026-12-01T14:19:37Z",
+      "pushed_at": "2026-12-02T19:18:41Z",
       "stars": 47,
       "topics": [
         "agent-monitoring",
@@ -35,7 +35,7 @@
       "language": "TypeScript",
       "latest_release": "v1.2.0",
       "name": "kiwimu",
-      "pushed_at": "2026-11-23T00:28:15Z",
+      "pushed_at": "2026-12-01T14:48:29Z",
       "stars": 29,
       "topics": [
         "ai",
@@ -79,7 +79,7 @@
       "language": "TypeScript",
       "latest_release": null,
       "name": "travelback",
-      "pushed_at": "2026-09-12T11:50:34Z",
+      "pushed_at": "2026-12-02T02:29:00Z",
       "stars": 12,
       "topics": [
         "animation",
@@ -121,9 +121,9 @@
       "description": "One icon for your whole Mac menu bar — and for everything that never had one. Native widgets for weather, calendar, system stats, passwords, usage meters, or any script and CLI.",
       "homepage": "https://barshelf.jiun.dev",
       "language": "Swift",
-      "latest_release": "v0.7.45",
+      "latest_release": "v0.7.46",
       "name": "barshelf",
-      "pushed_at": "2026-12-01T12:40:19Z",
+      "pushed_at": "2026-12-02T10:16:10Z",
       "stars": 2,
       "topics": [
         "claude-code",
@@ -143,13 +143,34 @@
       "url": "https://github.com/Open330/barshelf"
     },
     {
+      "created_at": "2026-07-08T01:05:45Z",
+      "description": "amux (agent mux) - tmux-native, agent-first terminal for persistent coding-agent workspaces.",
+      "homepage": "https://open330.github.io/amux/",
+      "language": "Swift",
+      "latest_release": "v0.2.0",
+      "name": "amux",
+      "pushed_at": "2026-12-01T23:50:10Z",
+      "stars": 1,
+      "topics": [
+        "ai-agents",
+        "developer-tools",
+        "ghostty",
+        "macos",
+        "muxa",
+        "swift",
+        "terminal",
+        "tmux"
+      ],
+      "url": "https://github.com/Open330/amux"
+    },
+    {
       "created_at": "2026-07-06T05:06:32Z",
       "description": "Use several Claude Code, Codex and other coding-agent accounts side by side: switch instantly, run isolated sessions, see every account's usage. Single Rust binary.",
       "homepage": null,
       "language": "Rust",
       "latest_release": "v0.2.5",
       "name": "aas",
-      "pushed_at": "2026-11-23T08:49:01Z",
+      "pushed_at": "2026-12-01T17:24:44Z",
       "stars": 1,
       "topics": [
         "account-switcher",
@@ -187,27 +208,6 @@
         "skills"
       ],
       "url": "https://github.com/Open330/agt"
-    },
-    {
-      "created_at": "2026-07-08T01:05:45Z",
-      "description": "amux (agent mux) - tmux-native, agent-first terminal for persistent coding-agent workspaces.",
-      "homepage": "https://open330.github.io/amux/",
-      "language": "Swift",
-      "latest_release": "v0.2.0",
-      "name": "amux",
-      "pushed_at": "2026-10-21T08:33:46Z",
-      "stars": 1,
-      "topics": [
-        "ai-agents",
-        "developer-tools",
-        "ghostty",
-        "macos",
-        "muxa",
-        "swift",
-        "terminal",
-        "tmux"
-      ],
-      "url": "https://github.com/Open330/amux"
     },
     {
       "created_at": "2026-07-15T10:03:55Z",
@@ -257,10 +257,33 @@
       "language": "Python",
       "latest_release": "v1.0.8",
       "name": "haejo",
-      "pushed_at": "2026-12-01T12:48:08Z",
+      "pushed_at": "2026-12-02T07:36:31Z",
       "stars": 0,
       "topics": [],
       "url": "https://github.com/Open330/haejo"
+    },
+    {
+      "created_at": "2026-02-19T01:10:35Z",
+      "description": "Official BurstPick website built with Next.js 16, React 19, and Tailwind CSS.",
+      "homepage": "https://burstpick.app",
+      "language": "TypeScript",
+      "latest_release": null,
+      "name": "BurstPick-web",
+      "pushed_at": "2026-12-01T23:47:22Z",
+      "stars": 0,
+      "topics": [
+        "burstpick",
+        "framer-motion",
+        "i18n",
+        "next-intl",
+        "nextjs",
+        "react",
+        "tailwindcss",
+        "typescript",
+        "vercel",
+        "website"
+      ],
+      "url": "https://github.com/Open330/BurstPick-web"
     },
     {
       "created_at": "2026-09-20T09:30:58Z",
@@ -284,29 +307,6 @@
         "social-media"
       ],
       "url": "https://github.com/Open330/somun"
-    },
-    {
-      "created_at": "2026-02-19T01:10:35Z",
-      "description": "Official BurstPick website built with Next.js 16, React 19, and Tailwind CSS.",
-      "homepage": "https://burstpick.app",
-      "language": "TypeScript",
-      "latest_release": null,
-      "name": "BurstPick-web",
-      "pushed_at": "2026-11-12T08:45:14Z",
-      "stars": 0,
-      "topics": [
-        "burstpick",
-        "framer-motion",
-        "i18n",
-        "next-intl",
-        "nextjs",
-        "react",
-        "tailwindcss",
-        "typescript",
-        "vercel",
-        "website"
-      ],
-      "url": "https://github.com/Open330/BurstPick-web"
     },
     {
       "created_at": "2026-09-20T09:19:43Z",
