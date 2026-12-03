@@ -17,7 +17,7 @@
   <img src="https://img.shields.io/badge/team-9-green?style=flat-square" alt="Team">
   <img src="https://img.shields.io/badge/founded-Feb%202026-purple?style=flat-square" alt="Founded">
   <img src="https://img.shields.io/badge/code%20by-AI%20agents%20only-red?style=flat-square" alt="AI Agents Only">
-  <img src="https://img.shields.io/badge/lines%20of%20code-3%2C107%2C884-orange?style=flat-square" alt="LOC">
+  <img src="https://img.shields.io/badge/lines%20of%20code-3%2C113%2C261-orange?style=flat-square" alt="LOC">
 </p>
 
 ---
@@ -61,38 +61,38 @@ This policy exists to preserve code integrity, eliminate human-induced defects, 
 Commit activity across all repositories (KST, UTC+9):
 
 ```
- 12 AM  █████████████████░░░ 1257
-  1 AM  ████████████████████ 1502
-  2 AM  █████████████████░░░ 1274
-  3 AM  █████████████████░░░ 1243  <-- 3:30 AM
+ 12 AM  █████████████████░░░ 1258
+  1 AM  ████████████████████ 1506
+  2 AM  █████████████████░░░ 1278
+  3 AM  █████████████████░░░ 1247  <-- 3:30 AM
   4 AM  ██████████████████░░ 1370
-  5 AM  ███████████████░░░░░ 1107
+  5 AM  ███████████████░░░░░ 1109
   6 AM  █████████████████░░░ 1258
-  7 AM  ████████████████░░░░ 1222
-  8 AM  ████████████████░░░░ 1196
-  9 AM  █████████████████░░░ 1242
- 10 AM  █████████████░░░░░░░ 983
- 11 AM  ███████████░░░░░░░░░ 831
- 12 PM  █████████████░░░░░░░ 948
-  1 PM  ████████░░░░░░░░░░░░ 638
-  2 PM  ████████░░░░░░░░░░░░ 566
-  3 PM  █████░░░░░░░░░░░░░░░ 402
-  4 PM  █████░░░░░░░░░░░░░░░ 406
-  5 PM  ██████░░░░░░░░░░░░░░ 454
-  6 PM  ████████░░░░░░░░░░░░ 576
-  7 PM  ████████████░░░░░░░░ 904
-  8 PM  ███████████████░░░░░ 1134
-  9 PM  █████████████░░░░░░░ 983
- 10 PM  ███████████████░░░░░ 1090
+  7 AM  ████████████████░░░░ 1226
+  8 AM  ████████████████░░░░ 1197
+  9 AM  █████████████████░░░ 1243
+ 10 AM  █████████████░░░░░░░ 984
+ 11 AM  ███████████░░░░░░░░░ 832
+ 12 PM  █████████████░░░░░░░ 950
+  1 PM  ████████░░░░░░░░░░░░ 639
+  2 PM  ████████░░░░░░░░░░░░ 568
+  3 PM  █████░░░░░░░░░░░░░░░ 405
+  4 PM  █████░░░░░░░░░░░░░░░ 407
+  5 PM  ██████░░░░░░░░░░░░░░ 455
+  6 PM  ████████░░░░░░░░░░░░ 577
+  7 PM  ████████████░░░░░░░░ 906
+  8 PM  ███████████████░░░░░ 1135
+  9 PM  █████████████░░░░░░░ 984
+ 10 PM  ███████████████░░░░░ 1094
  11 PM  ████████████████░░░░ 1210
 ```
 
 | Period | Hours | Commits | Share |
 |--------|-------|--------:|------:|
-| 🌙 Night | 12–5 AM | 7753 | 33% |
-| ☀️ Morning | 6–11 AM | 6732 | 28% |
-| 🌤️ Afternoon | 12–5 PM | 3414 | 14% |
-| 🌆 Evening | 6–11 PM | 5897 | 25% |
+| 🌙 Night | 12–5 AM | 7768 | 33% |
+| ☀️ Morning | 6–11 AM | 6740 | 28% |
+| 🌤️ Afternoon | 12–5 PM | 3424 | 14% |
+| 🌆 Evening | 6–11 PM | 5906 | 25% |
 
 > **33%** of all commits land between midnight and 5 AM. The name isn't ironic.
 
@@ -100,12 +100,12 @@ Commit activity across all repositories (KST, UTC+9):
 
 | Language | Files | Code | Comments | Blanks |
 |----------|------:|-----:|---------:|-------:|
-| Rust | 2,379 | 1,185,123 | 71,749 | 92,717 |
-| Swift | 3,159 | 831,616 | 95,860 | 95,771 |
+| Rust | 2,384 | 1,188,323 | 71,894 | 92,840 |
+| Swift | 3,161 | 832,332 | 95,933 | 95,834 |
 | TypeScript | 3,157 | 616,782 | 100,202 | 58,676 |
-| Python | 1,684 | 349,396 | 19,340 | 31,869 |
-| JavaScript | 208 | 35,614 | 2,779 | 2,538 |
-| Shell | 248 | 34,213 | 4,059 | 4,121 |
+| Python | 1,689 | 350,241 | 19,365 | 31,911 |
+| JavaScript | 209 | 35,877 | 2,779 | 2,544 |
+| Shell | 252 | 34,566 | 4,148 | 4,133 |
 | CSS | 59 | 12,247 | 650 | 1,194 |
 | Powershell | 26 | 8,736 | 331 | 676 |
 | Svelte | 29 | 8,091 | 453 | 558 |
@@ -133,18 +133,18 @@ Commit activity across all repositories (KST, UTC+9):
 | Windows Resource-Definition Script | 1 | 39 | 0 | 4 |
 | Java | 1 | 17 | 0 | 1 |
 | JSONC | 1 | 10 | 0 | 0 |
-| **Total** | **11,864** | **3,107,880** | **303,938** | **290,444** |
+| **Total** | **11,881** | **3,113,257** | **304,270** | **290,690** |
 
 ### 💻 Tech stack
 
 ```mermaid
 pie title Codebase by language (bytes)
-    "Rust" : 47989596
-    "Swift" : 45881403
+    "Rust" : 48118207
+    "Swift" : 45921546
     "TypeScript" : 41603233
-    "Python" : 18817076
-    "JavaScript" : 2203208
-    "Shell" : 1613678
+    "Python" : 18857357
+    "JavaScript" : 2216617
+    "Shell" : 1635291
     "CSS" : 610065
     "PowerShell" : 388885
     "C++" : 388775
@@ -181,7 +181,7 @@ pie title Codebase by language (bytes)
 
 ### 🔍 Insights
 
-- Busiest commit hour is **1 AM KST** with **1502** commits; **33%** of activity lands between midnight and 5 AM.
+- Busiest commit hour is **1 AM KST** with **1506** commits; **33%** of activity lands between midnight and 5 AM.
 - Language concentration is high: **Rust** leads with **30%** of tracked bytes, and the top 3 languages make up **84%**.
 - Product surface is web-forward: TypeScript/JavaScript/CSS/HTML account for **22%** of code LOC.
 - Tooling and systems depth is substantial: Rust + shell-focused languages account for **40%** of code LOC.
@@ -193,8 +193,8 @@ pie title Codebase by language (bytes)
 
 | | Contributor | Lines changed | |
 |---|---|---:|---|
-| <a href="https://github.com/jiunbae"><img src="https://avatars.githubusercontent.com/u/7712538?v=4&s=40" width="40" height="40" alt="jiunbae"></a> | [@jiunbae](https://github.com/jiunbae) | 5,112,392 | `████████████████████` |
-| <a href="https://github.com/claude"><img src="https://avatars.githubusercontent.com/u/81847?v=4&s=40" width="40" height="40" alt="claude"></a> | [@claude](https://github.com/claude) | 4,029,229 | `████████████████░░░░` |
+| <a href="https://github.com/jiunbae"><img src="https://avatars.githubusercontent.com/u/7712538?v=4&s=40" width="40" height="40" alt="jiunbae"></a> | [@jiunbae](https://github.com/jiunbae) | 5,121,323 | `████████████████████` |
+| <a href="https://github.com/claude"><img src="https://avatars.githubusercontent.com/u/81847?v=4&s=40" width="40" height="40" alt="claude"></a> | [@claude](https://github.com/claude) | 4,032,496 | `████████████████░░░░` |
 | <a href="https://github.com/hletrd"><img src="https://avatars.githubusercontent.com/u/9067894?v=4&s=40" width="40" height="40" alt="hletrd"></a> | [@hletrd](https://github.com/hletrd) | 2,454,459 | `██████████░░░░░░░░░░` |
 | <a href="https://github.com/circle-oo"><img src="https://avatars.githubusercontent.com/u/9482404?v=4&s=40" width="40" height="40" alt="circle-oo"></a> | [@circle-oo](https://github.com/circle-oo) | 290,020 | `█░░░░░░░░░░░░░░░░░░░` |
 | <a href="https://github.com/cheon7886"><img src="https://avatars.githubusercontent.com/u/2089059?v=4&s=40" width="40" height="40" alt="cheon7886"></a> | [@cheon7886](https://github.com/cheon7886) | 272,909 | `█░░░░░░░░░░░░░░░░░░░` |
@@ -208,7 +208,7 @@ pie title Codebase by language (bytes)
 
 | Project | Description | Stack | Stars | Latest release | Last push |
 |---------|-------------|-------|------:|----------------|-----------|
-| [**tend**](https://github.com/Open330/tend) | Know which tmux coding agent is waiting on you — and jump to it. Works with the Claude Cod… | Rust | 47 | [v0.10.51](https://github.com/Open330/tend/releases/latest) | 2026-12-02 |
+| [**tend**](https://github.com/Open330/tend) | Know which tmux coding agent is waiting on you — and jump to it. Works with the Claude Cod… | Rust | 47 | [v0.10.52](https://github.com/Open330/tend/releases/latest) | 2026-12-03 |
 | [**kiwimu**](https://github.com/Open330/kiwimu) | Turn textbooks, PDFs, and web content into your own interlinked learning wiki powered by L… | TypeScript | 29 | [v1.2.0](https://github.com/Open330/kiwimu/releases/latest) | 2026-12-01 |
 | [**context-compress**](https://github.com/Open330/context-compress) | MCP server and hook toolkit that compresses tool output to save context window tokens. | TypeScript | 15 | [v2026.8.3](https://github.com/Open330/context-compress/releases/latest) | 2026-09-12 |
 | [**travelback**](https://github.com/Open330/travelback) | Animate GPX, KML, and Google Location History into cinematic travel videos. | TypeScript | 12 |  | 2026-12-02 |
