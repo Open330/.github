@@ -17,7 +17,7 @@
   <img src="https://img.shields.io/badge/team-9-green?style=flat-square" alt="Team">
   <img src="https://img.shields.io/badge/founded-Feb%202026-purple?style=flat-square" alt="Founded">
   <img src="https://img.shields.io/badge/code%20by-AI%20agents%20only-red?style=flat-square" alt="AI Agents Only">
-  <img src="https://img.shields.io/badge/lines%20of%20code-3%2C113%2C261-orange?style=flat-square" alt="LOC">
+  <img src="https://img.shields.io/badge/lines%20of%20code-3%2C113%2C291-orange?style=flat-square" alt="LOC">
 </p>
 
 ---
@@ -61,7 +61,7 @@ This policy exists to preserve code integrity, eliminate human-induced defects, 
 Commit activity across all repositories (KST, UTC+9):
 
 ```
- 12 AM  █████████████████░░░ 1258
+ 12 AM  █████████████████░░░ 1260
   1 AM  ████████████████████ 1506
   2 AM  █████████████████░░░ 1278
   3 AM  █████████████████░░░ 1247  <-- 3:30 AM
@@ -69,9 +69,9 @@ Commit activity across all repositories (KST, UTC+9):
   5 AM  ███████████████░░░░░ 1109
   6 AM  █████████████████░░░ 1258
   7 AM  ████████████████░░░░ 1226
-  8 AM  ████████████████░░░░ 1197
+  8 AM  ████████████████░░░░ 1198
   9 AM  █████████████████░░░ 1243
- 10 AM  █████████████░░░░░░░ 984
+ 10 AM  █████████████░░░░░░░ 985
  11 AM  ███████████░░░░░░░░░ 832
  12 PM  █████████████░░░░░░░ 950
   1 PM  ████████░░░░░░░░░░░░ 639
@@ -84,15 +84,15 @@ Commit activity across all repositories (KST, UTC+9):
   8 PM  ███████████████░░░░░ 1135
   9 PM  █████████████░░░░░░░ 984
  10 PM  ███████████████░░░░░ 1094
- 11 PM  ████████████████░░░░ 1210
+ 11 PM  ████████████████░░░░ 1212
 ```
 
 | Period | Hours | Commits | Share |
 |--------|-------|--------:|------:|
-| 🌙 Night | 12–5 AM | 7768 | 33% |
-| ☀️ Morning | 6–11 AM | 6740 | 28% |
+| 🌙 Night | 12–5 AM | 7770 | 33% |
+| ☀️ Morning | 6–11 AM | 6742 | 28% |
 | 🌤️ Afternoon | 12–5 PM | 3424 | 14% |
-| 🌆 Evening | 6–11 PM | 5906 | 25% |
+| 🌆 Evening | 6–11 PM | 5908 | 25% |
 
 > **33%** of all commits land between midnight and 5 AM. The name isn't ironic.
 
@@ -103,7 +103,7 @@ Commit activity across all repositories (KST, UTC+9):
 | Rust | 2,384 | 1,188,323 | 71,894 | 92,840 |
 | Swift | 3,161 | 832,332 | 95,933 | 95,834 |
 | TypeScript | 3,157 | 616,782 | 100,202 | 58,676 |
-| Python | 1,689 | 350,241 | 19,365 | 31,911 |
+| Python | 1,689 | 350,271 | 19,372 | 31,920 |
 | JavaScript | 209 | 35,877 | 2,779 | 2,544 |
 | Shell | 252 | 34,566 | 4,148 | 4,133 |
 | CSS | 59 | 12,247 | 650 | 1,194 |
@@ -133,7 +133,7 @@ Commit activity across all repositories (KST, UTC+9):
 | Windows Resource-Definition Script | 1 | 39 | 0 | 4 |
 | Java | 1 | 17 | 0 | 1 |
 | JSONC | 1 | 10 | 0 | 0 |
-| **Total** | **11,881** | **3,113,257** | **304,270** | **290,690** |
+| **Total** | **11,881** | **3,113,287** | **304,277** | **290,699** |
 
 ### 💻 Tech stack
 
@@ -142,7 +142,7 @@ pie title Codebase by language (bytes)
     "Rust" : 48118207
     "Swift" : 45921546
     "TypeScript" : 41603233
-    "Python" : 18857357
+    "Python" : 18860448
     "JavaScript" : 2216617
     "Shell" : 1635291
     "CSS" : 610065
@@ -193,8 +193,8 @@ pie title Codebase by language (bytes)
 
 | | Contributor | Lines changed | |
 |---|---|---:|---|
-| <a href="https://github.com/jiunbae"><img src="https://avatars.githubusercontent.com/u/7712538?v=4&s=40" width="40" height="40" alt="jiunbae"></a> | [@jiunbae](https://github.com/jiunbae) | 5,121,323 | `████████████████████` |
-| <a href="https://github.com/claude"><img src="https://avatars.githubusercontent.com/u/81847?v=4&s=40" width="40" height="40" alt="claude"></a> | [@claude](https://github.com/claude) | 4,032,496 | `████████████████░░░░` |
+| <a href="https://github.com/jiunbae"><img src="https://avatars.githubusercontent.com/u/7712538?v=4&s=40" width="40" height="40" alt="jiunbae"></a> | [@jiunbae](https://github.com/jiunbae) | 5,121,381 | `████████████████████` |
+| <a href="https://github.com/claude"><img src="https://avatars.githubusercontent.com/u/81847?v=4&s=40" width="40" height="40" alt="claude"></a> | [@claude](https://github.com/claude) | 4,032,554 | `████████████████░░░░` |
 | <a href="https://github.com/hletrd"><img src="https://avatars.githubusercontent.com/u/9067894?v=4&s=40" width="40" height="40" alt="hletrd"></a> | [@hletrd](https://github.com/hletrd) | 2,454,459 | `██████████░░░░░░░░░░` |
 | <a href="https://github.com/circle-oo"><img src="https://avatars.githubusercontent.com/u/9482404?v=4&s=40" width="40" height="40" alt="circle-oo"></a> | [@circle-oo](https://github.com/circle-oo) | 290,020 | `█░░░░░░░░░░░░░░░░░░░` |
 | <a href="https://github.com/cheon7886"><img src="https://avatars.githubusercontent.com/u/2089059?v=4&s=40" width="40" height="40" alt="cheon7886"></a> | [@cheon7886](https://github.com/cheon7886) | 272,909 | `█░░░░░░░░░░░░░░░░░░░` |
