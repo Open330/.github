@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-06T05:56:54Z",
+  "generated_at": "2026-12-07T06:23:50Z",
   "projects": [
     {
       "created_at": "2026-04-24T07:46:01Z",
       "description": "Know which tmux coding agent is waiting on you — and jump to it. Works with the Claude Code, Codex, and Antigravity CLI sessions you already run. No wrapper, no new terminal.",
       "homepage": "https://open330.github.io/tend/",
       "language": "Rust",
-      "latest_release": "v0.10.54",
+      "latest_release": "v0.10.60",
       "name": "tend",
-      "pushed_at": "2026-12-05T14:23:49Z",
+      "pushed_at": "2026-12-07T04:25:17Z",
       "stars": 47,
       "topics": [
         "agent-monitoring",
@@ -121,9 +121,9 @@
       "description": "One icon for your whole Mac menu bar — and for everything that never had one. Native widgets for weather, calendar, system stats, passwords, usage meters, or any script and CLI.",
       "homepage": "https://barshelf.jiun.dev",
       "language": "Swift",
-      "latest_release": "v0.7.46",
+      "latest_release": "v0.7.47",
       "name": "barshelf",
-      "pushed_at": "2026-12-02T10:16:10Z",
+      "pushed_at": "2026-12-07T05:14:13Z",
       "stars": 2,
       "topics": [
         "claude-code",
@@ -141,6 +141,31 @@
         "widgets"
       ],
       "url": "https://github.com/Open330/barshelf"
+    },
+    {
+      "created_at": "2026-07-06T05:06:32Z",
+      "description": "Use several Claude Code, Codex and other coding-agent accounts side by side: switch instantly, run isolated sessions, see every account's usage. Single Rust binary.",
+      "homepage": null,
+      "language": "Rust",
+      "latest_release": "v0.2.6",
+      "name": "aas",
+      "pushed_at": "2026-12-06T17:05:24Z",
+      "stars": 1,
+      "topics": [
+        "account-switcher",
+        "ai-agents",
+        "claude-code",
+        "cli",
+        "codex",
+        "coding-agents",
+        "developer-tools",
+        "llm",
+        "macos",
+        "multi-account",
+        "rust",
+        "usage-monitor"
+      ],
+      "url": "https://github.com/Open330/aas"
     },
     {
       "created_at": "2026-07-08T01:05:45Z",
@@ -162,31 +187,6 @@
         "tmux"
       ],
       "url": "https://github.com/Open330/amux"
-    },
-    {
-      "created_at": "2026-07-06T05:06:32Z",
-      "description": "Use several Claude Code, Codex and other coding-agent accounts side by side: switch instantly, run isolated sessions, see every account's usage. Single Rust binary.",
-      "homepage": null,
-      "language": "Rust",
-      "latest_release": "v0.2.5",
-      "name": "aas",
-      "pushed_at": "2026-12-01T17:24:44Z",
-      "stars": 1,
-      "topics": [
-        "account-switcher",
-        "ai-agents",
-        "claude-code",
-        "cli",
-        "codex",
-        "coding-agents",
-        "developer-tools",
-        "llm",
-        "macos",
-        "multi-account",
-        "rust",
-        "usage-monitor"
-      ],
-      "url": "https://github.com/Open330/aas"
     },
     {
       "created_at": "2026-02-19T05:00:37Z",
