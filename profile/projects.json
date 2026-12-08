@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-07T06:23:50Z",
+  "generated_at": "2026-12-08T09:56:52Z",
   "projects": [
     {
       "created_at": "2026-04-24T07:46:01Z",
       "description": "Know which tmux coding agent is waiting on you — and jump to it. Works with the Claude Code, Codex, and Antigravity CLI sessions you already run. No wrapper, no new terminal.",
       "homepage": "https://open330.github.io/tend/",
       "language": "Rust",
-      "latest_release": "v0.10.60",
+      "latest_release": "v0.10.66",
       "name": "tend",
-      "pushed_at": "2026-12-07T04:25:17Z",
+      "pushed_at": "2026-12-08T09:53:07Z",
       "stars": 47,
       "topics": [
         "agent-monitoring",
@@ -149,7 +149,7 @@
       "language": "Rust",
       "latest_release": "v0.2.6",
       "name": "aas",
-      "pushed_at": "2026-12-06T17:05:24Z",
+      "pushed_at": "2026-12-07T10:02:48Z",
       "stars": 1,
       "topics": [
         "account-switcher",
