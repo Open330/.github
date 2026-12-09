@@ -15,6 +15,8 @@ log() {
 }
 
 export PATH="$HOME/.cargo/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+# The checkout lives on the NFS share; keep the cargo build off it.
+export CARGO_TARGET_DIR="${CARGO_TARGET_DIR:-/tmp/open330-profile-gen-target}"
 
 LOCK_DIR="/tmp/open330-profile-cron.lock"
 if ! mkdir "$LOCK_DIR" 2>/dev/null; then
@@ -58,16 +60,18 @@ cargo run --release --manifest-path scripts/profile-gen/Cargo.toml
 
 if git diff --quiet -- profile/README.md; then
   log "[open330-cron] no README changes"
+  # projects.json always changes (generated_at); drop it so the next run starts clean.
+  git restore -- profile/projects.json
   exit 0
 fi
 
 if [[ "$DRY_RUN" == "1" ]]; then
   log "[open330-cron] dry run complete; skipping commit/push"
-  git restore -- profile/README.md
+  git restore -- profile/README.md profile/projects.json
   exit 0
 fi
 
-git add profile/README.md
+git add profile/README.md profile/projects.json
 git commit -S -m "chore(profile): 🔄 update profile statistics"
 
 log "[open330-cron] pushing updates"
