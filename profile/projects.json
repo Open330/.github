@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-09T09:49:20Z",
+  "generated_at": "2026-12-10T13:08:01Z",
   "projects": [
     {
       "created_at": "2026-04-24T07:46:01Z",
       "description": "Know which tmux coding agent is waiting on you — and jump to it. Works with the Claude Code, Codex, and Antigravity CLI sessions you already run. No wrapper, no new terminal.",
       "homepage": "https://open330.github.io/tend/",
       "language": "Rust",
-      "latest_release": "v0.10.70",
+      "latest_release": "v0.10.74",
       "name": "tend",
-      "pushed_at": "2026-12-09T06:39:51Z",
+      "pushed_at": "2026-12-10T12:16:26Z",
       "stars": 47,
       "topics": [
         "agent-monitoring",
@@ -123,7 +123,7 @@
       "language": "Swift",
       "latest_release": "v0.7.47",
       "name": "barshelf",
-      "pushed_at": "2026-12-08T19:07:56Z",
+      "pushed_at": "2026-12-10T04:37:07Z",
       "stars": 2,
       "topics": [
         "claude-code",
@@ -147,9 +147,9 @@
       "description": "Use several Claude Code, Codex and other coding-agent accounts side by side: switch instantly, run isolated sessions, see every account's usage. Single Rust binary.",
       "homepage": null,
       "language": "Rust",
-      "latest_release": "v0.2.10",
+      "latest_release": "v0.2.12",
       "name": "aas",
-      "pushed_at": "2026-12-08T19:12:40Z",
+      "pushed_at": "2026-12-10T11:16:14Z",
       "stars": 1,
       "topics": [
         "account-switcher",
@@ -257,7 +257,7 @@
       "language": "Python",
       "latest_release": "v1.0.8",
       "name": "haejo",
-      "pushed_at": "2026-12-08T12:34:07Z",
+      "pushed_at": "2026-12-10T03:21:05Z",
       "stars": 0,
       "topics": [],
       "url": "https://github.com/Open330/haejo"
