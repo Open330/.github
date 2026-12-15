@@ -61,7 +61,7 @@ This policy exists to preserve code integrity, eliminate human-induced defects, 
 Commit activity across all repositories (KST, UTC+9):
 
 ```
- 12 AM  █████████████████░░░ 1276
+ 12 AM  █████████████████░░░ 1277
   1 AM  ████████████████████ 1521
   2 AM  █████████████████░░░ 1306
   3 AM  █████████████████░░░ 1257  <-- 3:30 AM
@@ -82,17 +82,17 @@ Commit activity across all repositories (KST, UTC+9):
   6 PM  ████████░░░░░░░░░░░░ 586
   7 PM  ████████████░░░░░░░░ 908
   8 PM  ███████████████░░░░░ 1145
-  9 PM  █████████████░░░░░░░ 990
+  9 PM  █████████████░░░░░░░ 991
  10 PM  ███████████████░░░░░ 1109
  11 PM  ████████████████░░░░ 1230
 ```
 
 | Period | Hours | Commits | Share |
 |--------|-------|--------:|------:|
-| 🌙 Night | 12–5 AM | 7912 | 33% |
+| 🌙 Night | 12–5 AM | 7913 | 33% |
 | ☀️ Morning | 6–11 AM | 6860 | 28% |
 | 🌤️ Afternoon | 12–5 PM | 3477 | 14% |
-| 🌆 Evening | 6–11 PM | 5968 | 25% |
+| 🌆 Evening | 6–11 PM | 5969 | 25% |
 
 > **33%** of all commits land between midnight and 5 AM. The name isn't ironic.
 
@@ -212,7 +212,7 @@ pie title Codebase by language (bytes)
 
 | Project | Description | Stack | Stars | Latest release | Last push |
 |---------|-------------|-------|------:|----------------|-----------|
-| [**tend**](https://github.com/Open330/tend) | Know which tmux coding agent is waiting on you — and jump to it. Works with the Claude Cod… | Rust | 47 | [v0.10.82](https://github.com/Open330/tend/releases/latest) | 2026-12-14 |
+| [**tend**](https://github.com/Open330/tend) | Know which tmux coding agent is waiting on you — and jump to it. Works with the Claude Cod… | Rust | 47 | [v0.10.82](https://github.com/Open330/tend/releases/latest) | 2026-12-15 |
 | [**kiwimu**](https://github.com/Open330/kiwimu) | Turn textbooks, PDFs, and web content into your own interlinked learning wiki powered by L… | TypeScript | 29 | [v1.2.0](https://github.com/Open330/kiwimu/releases/latest) | 2026-12-01 |
 | [**context-compress**](https://github.com/Open330/context-compress) | MCP server and hook toolkit that compresses tool output to save context window tokens. | TypeScript | 15 | [v2026.8.3](https://github.com/Open330/context-compress/releases/latest) | 2026-09-12 |
 | [**travelback**](https://github.com/Open330/travelback) | Animate GPX, KML, and Google Location History into cinematic travel videos. | TypeScript | 14 |  | 2026-12-02 |
