@@ -17,7 +17,7 @@
   <img src="https://img.shields.io/badge/team-9-green?style=flat-square" alt="Team">
   <img src="https://img.shields.io/badge/founded-Feb%202026-purple?style=flat-square" alt="Founded">
   <img src="https://img.shields.io/badge/code%20by-AI%20agents%20only-red?style=flat-square" alt="AI Agents Only">
-  <img src="https://img.shields.io/badge/lines%20of%20code-3%2C170%2C533-orange?style=flat-square" alt="LOC">
+  <img src="https://img.shields.io/badge/lines%20of%20code-3%2C171%2C842-orange?style=flat-square" alt="LOC">
 </p>
 
 ---
@@ -64,7 +64,7 @@ Commit activity across all repositories (KST, UTC+9):
  12 AM  █████████████████░░░ 1277
   1 AM  ████████████████████ 1521
   2 AM  █████████████████░░░ 1306
-  3 AM  █████████████████░░░ 1258  <-- 3:30 AM
+  3 AM  █████████████████░░░ 1262  <-- 3:30 AM
   4 AM  ███████████████████░ 1412
   5 AM  ███████████████░░░░░ 1141
   6 AM  █████████████████░░░ 1283
@@ -74,9 +74,9 @@ Commit activity across all repositories (KST, UTC+9):
  10 AM  █████████████░░░░░░░ 1008
  11 AM  ███████████░░░░░░░░░ 853
  12 PM  █████████████░░░░░░░ 964
-  1 PM  █████████░░░░░░░░░░░ 651
+  1 PM  █████████░░░░░░░░░░░ 652
   2 PM  ████████░░░░░░░░░░░░ 578
-  3 PM  █████░░░░░░░░░░░░░░░ 413
+  3 PM  █████░░░░░░░░░░░░░░░ 414
   4 PM  █████░░░░░░░░░░░░░░░ 413
   5 PM  ██████░░░░░░░░░░░░░░ 458
   6 PM  ████████░░░░░░░░░░░░ 586
@@ -89,9 +89,9 @@ Commit activity across all repositories (KST, UTC+9):
 
 | Period | Hours | Commits | Share |
 |--------|-------|--------:|------:|
-| 🌙 Night | 12–5 AM | 7915 | 33% |
+| 🌙 Night | 12–5 AM | 7919 | 33% |
 | ☀️ Morning | 6–11 AM | 6860 | 28% |
-| 🌤️ Afternoon | 12–5 PM | 3477 | 14% |
+| 🌤️ Afternoon | 12–5 PM | 3479 | 14% |
 | 🌆 Evening | 6–11 PM | 5972 | 25% |
 
 > **33%** of all commits land between midnight and 5 AM. The name isn't ironic.
@@ -100,7 +100,7 @@ Commit activity across all repositories (KST, UTC+9):
 
 | Language | Files | Code | Comments | Blanks |
 |----------|------:|-----:|---------:|-------:|
-| Rust | 2,424 | 1,233,915 | 78,507 | 95,005 |
+| Rust | 2,424 | 1,235,224 | 78,714 | 95,091 |
 | Swift | 3,178 | 837,882 | 97,204 | 96,383 |
 | TypeScript | 3,154 | 615,295 | 100,159 | 58,570 |
 | Python | 1,704 | 354,964 | 19,426 | 32,163 |
@@ -136,13 +136,13 @@ Commit activity across all repositories (KST, UTC+9):
 | Windows Resource-Definition Script | 1 | 39 | 0 | 4 |
 | Java | 1 | 17 | 0 | 1 |
 | JSONC | 1 | 10 | 0 | 0 |
-| **Total** | **11,977** | **3,170,529** | **312,375** | **293,836** |
+| **Total** | **11,977** | **3,171,838** | **312,582** | **293,922** |
 
 ### 💻 Tech stack
 
 ```mermaid
 pie title Codebase by language (bytes)
-    "Rust" : 50048090
+    "Rust" : 50114321
     "Swift" : 46319536
     "TypeScript" : 41550195
     "Python" : 19136300
@@ -197,7 +197,7 @@ pie title Codebase by language (bytes)
 
 | | Contributor | Lines changed | |
 |---|---|---:|---|
-| <a href="https://github.com/jiunbae"><img src="https://avatars.githubusercontent.com/u/7712538?v=4&s=40" width="40" height="40" alt="jiunbae"></a> | [@jiunbae](https://github.com/jiunbae) | 5,225,457 | `████████████████████` |
+| <a href="https://github.com/jiunbae"><img src="https://avatars.githubusercontent.com/u/7712538?v=4&s=40" width="40" height="40" alt="jiunbae"></a> | [@jiunbae](https://github.com/jiunbae) | 5,227,456 | `████████████████████` |
 | <a href="https://github.com/claude"><img src="https://avatars.githubusercontent.com/u/81847?v=4&s=40" width="40" height="40" alt="claude"></a> | [@claude](https://github.com/claude) | 4,126,366 | `████████████████░░░░` |
 | <a href="https://github.com/hletrd"><img src="https://avatars.githubusercontent.com/u/9067894?v=4&s=40" width="40" height="40" alt="hletrd"></a> | [@hletrd](https://github.com/hletrd) | 2,454,467 | `█████████░░░░░░░░░░░` |
 | <a href="https://github.com/circle-oo"><img src="https://avatars.githubusercontent.com/u/9482404?v=4&s=40" width="40" height="40" alt="circle-oo"></a> | [@circle-oo](https://github.com/circle-oo) | 290,020 | `█░░░░░░░░░░░░░░░░░░░` |
@@ -212,7 +212,7 @@ pie title Codebase by language (bytes)
 
 | Project | Description | Stack | Stars | Latest release | Last push |
 |---------|-------------|-------|------:|----------------|-----------|
-| [**tend**](https://github.com/Open330/tend) | Know which tmux coding agent is waiting on you — and jump to it. Works with the Claude Cod… | Rust | 47 | [v0.10.82](https://github.com/Open330/tend/releases/latest) | 2026-12-16 |
+| [**tend**](https://github.com/Open330/tend) | Know which tmux coding agent is waiting on you — and jump to it. Works with the Claude Cod… | Rust | 47 | [v0.10.82](https://github.com/Open330/tend/releases/latest) | 2026-12-17 |
 | [**kiwimu**](https://github.com/Open330/kiwimu) | Turn textbooks, PDFs, and web content into your own interlinked learning wiki powered by L… | TypeScript | 29 | [v1.2.0](https://github.com/Open330/kiwimu/releases/latest) | 2026-12-01 |
 | [**context-compress**](https://github.com/Open330/context-compress) | MCP server and hook toolkit that compresses tool output to save context window tokens. | TypeScript | 15 | [v2026.8.3](https://github.com/Open330/context-compress/releases/latest) | 2026-09-12 |
 | [**travelback**](https://github.com/Open330/travelback) | Animate GPX, KML, and Google Location History into cinematic travel videos. | TypeScript | 14 |  | 2026-12-02 |
