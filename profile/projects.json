@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-26T04:43:11Z",
+  "generated_at": "2026-12-27T04:29:21Z",
   "projects": [
     {
       "created_at": "2026-04-24T07:46:01Z",
       "description": "Know which tmux coding agent is waiting on you — and jump to it. Works with the Claude Code, Codex, and Antigravity CLI sessions you already run. No wrapper, no new terminal.",
       "homepage": "https://open330.github.io/tend/",
       "language": "Rust",
-      "latest_release": "v0.10.88",
+      "latest_release": "v0.10.90",
       "name": "tend",
-      "pushed_at": "2026-12-26T02:27:37Z",
+      "pushed_at": "2026-12-27T03:05:00Z",
       "stars": 47,
       "topics": [
         "agent-monitoring",
@@ -52,6 +52,29 @@
       "url": "https://github.com/Open330/kiwimu"
     },
     {
+      "created_at": "2026-02-21T15:13:52Z",
+      "description": "Animate GPX, KML, and Google Location History into cinematic travel videos.",
+      "homepage": "https://open330.github.io/travelback/",
+      "language": "TypeScript",
+      "latest_release": null,
+      "name": "travelback",
+      "pushed_at": "2026-12-02T02:29:00Z",
+      "stars": 15,
+      "topics": [
+        "animation",
+        "google-location-history",
+        "gpx",
+        "kml",
+        "maplibre",
+        "nextjs",
+        "react",
+        "travel",
+        "typescript",
+        "video"
+      ],
+      "url": "https://github.com/Open330/travelback"
+    },
+    {
       "created_at": "2026-03-02T08:28:50Z",
       "description": "MCP server and hook toolkit that compresses tool output to save context window tokens.",
       "homepage": "https://www.npmjs.com/package/context-compress",
@@ -71,29 +94,6 @@
         "typescript"
       ],
       "url": "https://github.com/Open330/context-compress"
-    },
-    {
-      "created_at": "2026-02-21T15:13:52Z",
-      "description": "Animate GPX, KML, and Google Location History into cinematic travel videos.",
-      "homepage": "https://open330.github.io/travelback/",
-      "language": "TypeScript",
-      "latest_release": null,
-      "name": "travelback",
-      "pushed_at": "2026-12-02T02:29:00Z",
-      "stars": 14,
-      "topics": [
-        "animation",
-        "google-location-history",
-        "gpx",
-        "kml",
-        "maplibre",
-        "nextjs",
-        "react",
-        "travel",
-        "typescript",
-        "video"
-      ],
-      "url": "https://github.com/Open330/travelback"
     },
     {
       "created_at": "2026-02-16T18:32:08Z",
@@ -121,9 +121,9 @@
       "description": "One icon for your whole Mac menu bar — and for everything that never had one. Native widgets for weather, calendar, system stats, passwords, usage meters, or any script and CLI.",
       "homepage": "https://barshelf.jiun.dev",
       "language": "Swift",
-      "latest_release": "v0.7.51",
+      "latest_release": "v0.7.52",
       "name": "barshelf",
-      "pushed_at": "2026-12-26T03:03:57Z",
+      "pushed_at": "2026-12-27T04:20:16Z",
       "stars": 2,
       "topics": [
         "claude-code",
@@ -147,9 +147,9 @@
       "description": "Use several Claude Code, Codex and other coding-agent accounts side by side: switch instantly, run isolated sessions, see every account's usage. Single Rust binary.",
       "homepage": null,
       "language": "Rust",
-      "latest_release": "v0.2.12",
+      "latest_release": "v0.2.13",
       "name": "aas",
-      "pushed_at": "2026-12-25T03:35:19Z",
+      "pushed_at": "2026-12-27T03:55:10Z",
       "stars": 1,
       "topics": [
         "account-switcher",
@@ -257,7 +257,7 @@
       "language": "Python",
       "latest_release": "v1.0.8",
       "name": "haejo",
-      "pushed_at": "2026-12-26T04:38:06Z",
+      "pushed_at": "2026-12-27T04:23:40Z",
       "stars": 0,
       "topics": [],
       "url": "https://github.com/Open330/haejo"
@@ -269,7 +269,7 @@
       "language": "TypeScript",
       "latest_release": null,
       "name": "somun",
-      "pushed_at": "2026-12-26T04:14:24Z",
+      "pushed_at": "2026-12-27T04:12:06Z",
       "stars": 0,
       "topics": [
         "build-in-public",
