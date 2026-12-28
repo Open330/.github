@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-27T04:29:21Z",
+  "generated_at": "2026-12-28T04:55:30Z",
   "projects": [
     {
       "created_at": "2026-04-24T07:46:01Z",
       "description": "Know which tmux coding agent is waiting on you — and jump to it. Works with the Claude Code, Codex, and Antigravity CLI sessions you already run. No wrapper, no new terminal.",
       "homepage": "https://open330.github.io/tend/",
       "language": "Rust",
-      "latest_release": "v0.10.90",
+      "latest_release": "v0.10.94",
       "name": "tend",
-      "pushed_at": "2026-12-27T03:05:00Z",
+      "pushed_at": "2026-12-27T23:50:39Z",
       "stars": 47,
       "topics": [
         "agent-monitoring",
@@ -59,7 +59,7 @@
       "latest_release": null,
       "name": "travelback",
       "pushed_at": "2026-12-02T02:29:00Z",
-      "stars": 15,
+      "stars": 16,
       "topics": [
         "animation",
         "google-location-history",
@@ -121,9 +121,9 @@
       "description": "One icon for your whole Mac menu bar — and for everything that never had one. Native widgets for weather, calendar, system stats, passwords, usage meters, or any script and CLI.",
       "homepage": "https://barshelf.jiun.dev",
       "language": "Swift",
-      "latest_release": "v0.7.52",
+      "latest_release": "v0.7.53",
       "name": "barshelf",
-      "pushed_at": "2026-12-27T04:20:16Z",
+      "pushed_at": "2026-12-28T01:20:33Z",
       "stars": 2,
       "topics": [
         "claude-code",
@@ -147,9 +147,9 @@
       "description": "Use several Claude Code, Codex and other coding-agent accounts side by side: switch instantly, run isolated sessions, see every account's usage. Single Rust binary.",
       "homepage": null,
       "language": "Rust",
-      "latest_release": "v0.2.13",
+      "latest_release": "v0.2.15",
       "name": "aas",
-      "pushed_at": "2026-12-27T03:55:10Z",
+      "pushed_at": "2026-12-28T03:53:09Z",
       "stars": 1,
       "topics": [
         "account-switcher",
@@ -257,7 +257,7 @@
       "language": "Python",
       "latest_release": "v1.0.8",
       "name": "haejo",
-      "pushed_at": "2026-12-27T04:23:40Z",
+      "pushed_at": "2026-12-28T04:45:15Z",
       "stars": 0,
       "topics": [],
       "url": "https://github.com/Open330/haejo"
@@ -269,7 +269,7 @@
       "language": "TypeScript",
       "latest_release": null,
       "name": "somun",
-      "pushed_at": "2026-12-27T04:12:06Z",
+      "pushed_at": "2026-12-28T03:59:26Z",
       "stars": 0,
       "topics": [
         "build-in-public",

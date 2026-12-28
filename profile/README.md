@@ -17,7 +17,7 @@
   <img src="https://img.shields.io/badge/team-9-green?style=flat-square" alt="Team">
   <img src="https://img.shields.io/badge/founded-Feb%202026-purple?style=flat-square" alt="Founded">
   <img src="https://img.shields.io/badge/code%20by-AI%20agents%20only-red?style=flat-square" alt="AI Agents Only">
-  <img src="https://img.shields.io/badge/lines%20of%20code-3%2C358%2C642-orange?style=flat-square" alt="LOC">
+  <img src="https://img.shields.io/badge/lines%20of%20code-3%2C371%2C486-orange?style=flat-square" alt="LOC">
 </p>
 
 ---
@@ -27,7 +27,7 @@ We are a group of engineers who build at 3:30 AM.
 **open330** creates practical, production-ready tools and services that leverage cutting-edge AI. We actively use LLM agents throughout our entire development workflow — from planning and implementation to review and deployment.
 
 Latest additions: **[somun](https://github.com/Open330/somun)**, **[kitbag](https://github.com/Open330/kitbag)**, **[haejo](https://github.com/Open330/haejo)**.
-Recently active: **[haejo](https://github.com/Open330/haejo)**, **[barshelf](https://github.com/Open330/barshelf)**, **[somun](https://github.com/Open330/somun)**.
+Recently active: **[haejo](https://github.com/Open330/haejo)**, **[somun](https://github.com/Open330/somun)**, **[aas](https://github.com/Open330/aas)**.
 
 ### 🤖 AI-only code changes
 
@@ -61,38 +61,38 @@ This policy exists to preserve code integrity, eliminate human-induced defects, 
 Commit activity across all repositories (KST, UTC+9):
 
 ```
- 12 AM  █████████████████░░░ 1325
-  1 AM  ████████████████████ 1588
-  2 AM  █████████████████░░░ 1365
-  3 AM  ████████████████░░░░ 1301  <-- 3:30 AM
-  4 AM  ██████████████████░░ 1457
-  5 AM  ███████████████░░░░░ 1187
-  6 AM  █████████████████░░░ 1324
-  7 AM  ████████████████░░░░ 1268
-  8 AM  ████████████████░░░░ 1261
-  9 AM  ████████████████░░░░ 1308
- 10 AM  █████████████░░░░░░░ 1069
- 11 AM  ███████████░░░░░░░░░ 888
- 12 PM  ████████████░░░░░░░░ 991
-  1 PM  █████████░░░░░░░░░░░ 693
-  2 PM  ████████░░░░░░░░░░░░ 627
-  3 PM  ██████░░░░░░░░░░░░░░ 451
-  4 PM  █████░░░░░░░░░░░░░░░ 429
-  5 PM  ██████░░░░░░░░░░░░░░ 481
-  6 PM  ████████░░░░░░░░░░░░ 612
-  7 PM  ████████████░░░░░░░░ 930
-  8 PM  ███████████████░░░░░ 1180
-  9 PM  ██████████████░░░░░░ 1100
- 10 PM  ███████████████░░░░░ 1169
- 11 PM  █████████████████░░░ 1351
+ 12 AM  █████████████████░░░ 1332
+  1 AM  ████████████████████ 1598
+  2 AM  █████████████████░░░ 1370
+  3 AM  ████████████████░░░░ 1308  <-- 3:30 AM
+  4 AM  ██████████████████░░ 1460
+  5 AM  ███████████████░░░░░ 1200
+  6 AM  █████████████████░░░ 1332
+  7 AM  ████████████████░░░░ 1275
+  8 AM  ████████████████░░░░ 1269
+  9 AM  █████████████████░░░ 1323
+ 10 AM  █████████████░░░░░░░ 1078
+ 11 AM  ███████████░░░░░░░░░ 898
+ 12 PM  ████████████░░░░░░░░ 993
+  1 PM  █████████░░░░░░░░░░░ 696
+  2 PM  ████████░░░░░░░░░░░░ 630
+  3 PM  ██████░░░░░░░░░░░░░░ 463
+  4 PM  █████░░░░░░░░░░░░░░░ 438
+  5 PM  ██████░░░░░░░░░░░░░░ 485
+  6 PM  ████████░░░░░░░░░░░░ 622
+  7 PM  ████████████░░░░░░░░ 934
+  8 PM  ███████████████░░░░░ 1184
+  9 PM  ██████████████░░░░░░ 1105
+ 10 PM  ███████████████░░░░░ 1175
+ 11 PM  █████████████████░░░ 1364
 ```
 
 | Period | Hours | Commits | Share |
 |--------|-------|--------:|------:|
-| 🌙 Night | 12–5 AM | 8223 | 32% |
-| ☀️ Morning | 6–11 AM | 7118 | 28% |
-| 🌤️ Afternoon | 12–5 PM | 3672 | 14% |
-| 🌆 Evening | 6–11 PM | 6342 | 25% |
+| 🌙 Night | 12–5 AM | 8268 | 32% |
+| ☀️ Morning | 6–11 AM | 7175 | 28% |
+| 🌤️ Afternoon | 12–5 PM | 3705 | 15% |
+| 🌆 Evening | 6–11 PM | 6384 | 25% |
 
 > **32%** of all commits land between midnight and 5 AM. The name isn't ironic.
 
@@ -100,16 +100,16 @@ Commit activity across all repositories (KST, UTC+9):
 
 | Language | Files | Code | Comments | Blanks |
 |----------|------:|-----:|---------:|-------:|
-| Rust | 2,482 | 1,315,924 | 89,492 | 98,993 |
-| Swift | 3,296 | 892,512 | 104,758 | 101,204 |
-| TypeScript | 3,197 | 621,766 | 100,543 | 58,984 |
-| Python | 1,822 | 398,116 | 21,595 | 35,961 |
-| JavaScript | 211 | 37,764 | 2,976 | 2,656 |
-| Shell | 253 | 34,673 | 4,163 | 4,137 |
-| CSS | 59 | 12,324 | 663 | 1,195 |
-| Powershell | 28 | 8,908 | 349 | 687 |
+| Rust | 2,487 | 1,321,484 | 90,069 | 99,274 |
+| Swift | 3,300 | 894,178 | 104,958 | 101,357 |
+| TypeScript | 3,201 | 622,381 | 100,579 | 59,018 |
+| Python | 1,828 | 398,976 | 21,579 | 35,966 |
+| JavaScript | 211 | 37,770 | 2,978 | 2,656 |
+| Shell | 256 | 34,930 | 4,182 | 4,144 |
+| CSS | 59 | 12,335 | 667 | 1,195 |
+| HTML | 35 | 9,839 | 41 | 528 |
+| Powershell | 28 | 8,937 | 353 | 689 |
 | Svelte | 29 | 8,091 | 453 | 558 |
-| HTML | 34 | 6,010 | 41 | 325 |
 | Autoconf | 723 | 5,520 | 13 | 190 |
 | JSONL | 19 | 3,543 | 0 | 0 |
 | C Header | 14 | 2,498 | 7,966 | 988 |
@@ -122,11 +122,11 @@ Commit activity across all repositories (KST, UTC+9):
 | Patch | 5 | 509 | 0 | 27 |
 | Objective C | 1 | 487 | 54 | 76 |
 | C++ | 5 | 484 | 16 | 54 |
-| Systemd | 12 | 275 | 0 | 26 |
 | Ruby | 9 | 273 | 49 | 49 |
+| Systemd | 12 | 273 | 0 | 26 |
 | XAML | 5 | 254 | 2 | 10 |
+| Dockerfile | 7 | 155 | 52 | 53 |
 | BASH | 6 | 144 | 45 | 22 |
-| Dockerfile | 6 | 142 | 50 | 53 |
 | Batch | 2 | 115 | 31 | 17 |
 | CloudFormation (YAML) | 1 | 95 | 12 | 7 |
 | Nix | 1 | 78 | 0 | 11 |
@@ -137,35 +137,36 @@ Commit activity across all repositories (KST, UTC+9):
 | Zsh | 1 | 33 | 22 | 0 |
 | Java | 1 | 17 | 0 | 1 |
 | JSONC | 1 | 10 | 0 | 0 |
-| **Total** | **12,320** | **3,358,638** | **333,674** | **306,957** |
+| **Total** | **12,344** | **3,371,482** | **334,502** | **307,642** |
 
 ### 💻 Tech stack
 
 ```mermaid
 pie title Codebase by language (bytes)
-    "Rust" : 53981999
-    "Swift" : 48875426
-    "TypeScript" : 41986250
-    "Python" : 21819180
-    "JavaScript" : 2338910
-    "Shell" : 1645276
-    "CSS" : 618118
-    "PowerShell" : 400139
+    "Rust" : 54245210
+    "Swift" : 48979264
+    "TypeScript" : 42024336
+    "Python" : 21865030
+    "JavaScript" : 2339638
+    "Shell" : 1656256
+    "CSS" : 619499
+    "HTML" : 411902
+    "PowerShell" : 402156
     "C++" : 388775
     "Svelte" : 275766
-    "HTML" : 221574
     "C" : 197825
     "C#" : 116587
     "Lua" : 48814
     "Metal" : 33192
     "Go" : 22811
     "Ruby" : 13264
-    "Dockerfile" : 7804
+    "Dockerfile" : 8742
     "HLSL" : 7527
     "PLpgSQL" : 5966
     "Batchfile" : 5660
     "Nix" : 3168
     "Makefile" : 2991
+    "Tape" : 569
 ```
 
 <p>
@@ -186,20 +187,20 @@ pie title Codebase by language (bytes)
 
 ### 🔍 Insights
 
-- Busiest commit hour is **1 AM KST** with **1588** commits; **32%** of activity lands between midnight and 5 AM.
+- Busiest commit hour is **1 AM KST** with **1598** commits; **32%** of activity lands between midnight and 5 AM.
 - Language concentration is high: **Rust** leads with **31%** of tracked bytes, and the top 3 languages make up **84%**.
 - Product surface is web-forward: TypeScript/JavaScript/CSS/HTML account for **20%** of code LOC.
-- Tooling and systems depth is substantial: Rust + shell-focused languages account for **40%** of code LOC.
+- Tooling and systems depth is substantial: Rust + shell-focused languages account for **41%** of code LOC.
 - Readability profile is deliberate: roughly **9.9** comment lines and **9.1** blank lines per 100 lines of code.
 - Contributor concentration is strong: [@jiunbae](https://github.com/jiunbae) drives **42%** of tracked line changes, and the top 3 contributors account for **94%**.
-- Portfolio shape: **22 public projects**, **117 stars** combined, **13** with a tagged release.
+- Portfolio shape: **22 public projects**, **118 stars** combined, **13** with a tagged release.
 
 ### 🏆 Top contributors
 
 | | Contributor | Lines changed | |
 |---|---|---:|---|
-| <a href="https://github.com/jiunbae"><img src="https://avatars.githubusercontent.com/u/7712538?v=4&s=40" width="40" height="40" alt="jiunbae"></a> | [@jiunbae](https://github.com/jiunbae) | 5,447,483 | `████████████████████` |
-| <a href="https://github.com/claude"><img src="https://avatars.githubusercontent.com/u/81847?v=4&s=40" width="40" height="40" alt="claude"></a> | [@claude](https://github.com/claude) | 4,318,029 | `████████████████░░░░` |
+| <a href="https://github.com/jiunbae"><img src="https://avatars.githubusercontent.com/u/7712538?v=4&s=40" width="40" height="40" alt="jiunbae"></a> | [@jiunbae](https://github.com/jiunbae) | 5,467,997 | `████████████████████` |
+| <a href="https://github.com/claude"><img src="https://avatars.githubusercontent.com/u/81847?v=4&s=40" width="40" height="40" alt="claude"></a> | [@claude](https://github.com/claude) | 4,338,543 | `████████████████░░░░` |
 | <a href="https://github.com/hletrd"><img src="https://avatars.githubusercontent.com/u/9067894?v=4&s=40" width="40" height="40" alt="hletrd"></a> | [@hletrd](https://github.com/hletrd) | 2,454,467 | `█████████░░░░░░░░░░░` |
 | <a href="https://github.com/circle-oo"><img src="https://avatars.githubusercontent.com/u/9482404?v=4&s=40" width="40" height="40" alt="circle-oo"></a> | [@circle-oo](https://github.com/circle-oo) | 290,020 | `█░░░░░░░░░░░░░░░░░░░` |
 | <a href="https://github.com/cheon7886"><img src="https://avatars.githubusercontent.com/u/2089059?v=4&s=40" width="40" height="40" alt="cheon7886"></a> | [@cheon7886](https://github.com/cheon7886) | 272,909 | `█░░░░░░░░░░░░░░░░░░░` |
@@ -213,19 +214,19 @@ pie title Codebase by language (bytes)
 
 | Project | Description | Stack | Stars | Latest release | Last push |
 |---------|-------------|-------|------:|----------------|-----------|
-| [**tend**](https://github.com/Open330/tend) | Know which tmux coding agent is waiting on you — and jump to it. Works with the Claude Cod… | Rust | 47 | [v0.10.90](https://github.com/Open330/tend/releases/latest) | 2026-12-27 |
+| [**tend**](https://github.com/Open330/tend) | Know which tmux coding agent is waiting on you — and jump to it. Works with the Claude Cod… | Rust | 47 | [v0.10.94](https://github.com/Open330/tend/releases/latest) | 2026-12-27 |
 | [**kiwimu**](https://github.com/Open330/kiwimu) | Turn textbooks, PDFs, and web content into your own interlinked learning wiki powered by L… | TypeScript | 29 | [v1.2.0](https://github.com/Open330/kiwimu/releases/latest) | 2026-12-01 |
-| [**travelback**](https://github.com/Open330/travelback) | Animate GPX, KML, and Google Location History into cinematic travel videos. | TypeScript | 15 |  | 2026-12-02 |
+| [**travelback**](https://github.com/Open330/travelback) | Animate GPX, KML, and Google Location History into cinematic travel videos. | TypeScript | 16 |  | 2026-12-02 |
 | [**context-compress**](https://github.com/Open330/context-compress) | MCP server and hook toolkit that compresses tool output to save context window tokens. | TypeScript | 15 | [v2026.8.3](https://github.com/Open330/context-compress/releases/latest) | 2026-09-12 |
 | [**open-agent-contribution**](https://github.com/Open330/open-agent-contribution) | Use spare AI agent tokens to automatically contribute to GitHub repositories. | TypeScript | 4 | [v2026.222.1](https://github.com/Open330/open-agent-contribution/releases/latest) | 2026-03-20 |
-| [**barshelf**](https://github.com/Open330/barshelf) | One icon for your whole Mac menu bar — and for everything that never had one. Native widge… | Swift | 2 | [v0.7.52](https://github.com/Open330/barshelf/releases/latest) | 2026-12-27 |
-| [**aas**](https://github.com/Open330/aas) | Use several Claude Code, Codex and other coding-agent accounts side by side: switch instan… | Rust | 1 | [v0.2.13](https://github.com/Open330/aas/releases/latest) | 2026-12-27 |
+| [**barshelf**](https://github.com/Open330/barshelf) | One icon for your whole Mac menu bar — and for everything that never had one. Native widge… | Swift | 2 | [v0.7.53](https://github.com/Open330/barshelf/releases/latest) | 2026-12-28 |
+| [**aas**](https://github.com/Open330/aas) | Use several Claude Code, Codex and other coding-agent accounts side by side: switch instan… | Rust | 1 | [v0.2.15](https://github.com/Open330/aas/releases/latest) | 2026-12-28 |
 | [**amux**](https://github.com/Open330/amux) | amux (agent mux) - tmux-native, agent-first terminal for persistent coding-agent workspace… | Swift | 1 | [v0.2.0](https://github.com/Open330/amux/releases/latest) | 2026-12-01 |
 | [**agt**](https://github.com/Open330/agt) | A modular toolkit for extending AI coding agents with skills, personas, and hooks. | Rust | 1 | [v2026.10.1](https://github.com/Open330/agt/releases/latest) | 2026-11-02 |
 | [**ccusage-fleet**](https://github.com/Open330/ccusage-fleet) | Aggregate ccusage reports across local and SSH-connected machines | JavaScript | 1 | [v0.4.0](https://github.com/Open330/ccusage-fleet/releases/latest) | 2026-09-12 |
 | [**agent-quotas**](https://github.com/Open330/agent-quotas) | Quota monitoring server for Claude Code, Codex CLI, and other shared AI subscriptions. | Rust | 1 |  | 2026-09-12 |
-| [**haejo**](https://github.com/Open330/haejo) | Let AI agents use your apps. Reusable computer use for Claude and Codex. Make it once. Use… | Python | 0 | [v1.0.8](https://github.com/Open330/haejo/releases/latest) | 2026-12-27 |
-| [**somun**](https://github.com/Open330/somun) | 소문 — 홍보가 서툰 개발자를 위해, 릴리스·PR·커밋을 사용자가 이해하는 소개 글 초안으로. Turns what you shipped into posts you… | TypeScript | 0 |  | 2026-12-27 |
+| [**haejo**](https://github.com/Open330/haejo) | Let AI agents use your apps. Reusable computer use for Claude and Codex. Make it once. Use… | Python | 0 | [v1.0.8](https://github.com/Open330/haejo/releases/latest) | 2026-12-28 |
+| [**somun**](https://github.com/Open330/somun) | 소문 — 홍보가 서툰 개발자를 위해, 릴리스·PR·커밋을 사용자가 이해하는 소개 글 초안으로. Turns what you shipped into posts you… | TypeScript | 0 |  | 2026-12-28 |
 | [**BurstPick-web**](https://github.com/Open330/BurstPick-web) | Official BurstPick website built with Next.js 16, React 19, and Tailwind CSS. | TypeScript | 0 |  | 2026-12-01 |
 | [**kitbag**](https://github.com/Open330/kitbag) | Everything this machine holds that is yours: what it is, whose it is, and how it gets onto… | Rust | 0 | [v0.18.2](https://github.com/Open330/kitbag/releases/latest) | 2026-09-22 |
 | [**agent-guide**](https://github.com/Open330/agent-guide) | Let any agent walk users through your project, interactively. A manifest format and sessio… | JavaScript | 0 |  | 2026-09-19 |
