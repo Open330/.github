@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-28T04:55:30Z",
+  "generated_at": "2026-12-29T06:01:01Z",
   "projects": [
     {
       "created_at": "2026-04-24T07:46:01Z",
       "description": "Know which tmux coding agent is waiting on you — and jump to it. Works with the Claude Code, Codex, and Antigravity CLI sessions you already run. No wrapper, no new terminal.",
       "homepage": "https://open330.github.io/tend/",
       "language": "Rust",
-      "latest_release": "v0.10.94",
+      "latest_release": "v0.10.97",
       "name": "tend",
-      "pushed_at": "2026-12-27T23:50:39Z",
+      "pushed_at": "2026-12-29T05:58:31Z",
       "stars": 47,
       "topics": [
         "agent-monitoring",
@@ -118,12 +118,12 @@
     },
     {
       "created_at": "2026-07-08T02:10:36Z",
-      "description": "One icon for your whole Mac menu bar — and for everything that never had one. Native widgets for weather, calendar, system stats, passwords, usage meters, or any script and CLI.",
+      "description": "Everything you check, behind one menu bar icon. Native Mac widgets for weather, calendar, system stats, passwords, usage meters, or any script and CLI.",
       "homepage": "https://barshelf.jiun.dev",
       "language": "Swift",
-      "latest_release": "v0.7.53",
+      "latest_release": "v0.7.56",
       "name": "barshelf",
-      "pushed_at": "2026-12-28T01:20:33Z",
+      "pushed_at": "2026-12-29T05:33:36Z",
       "stars": 2,
       "topics": [
         "claude-code",
@@ -147,9 +147,9 @@
       "description": "Use several Claude Code, Codex and other coding-agent accounts side by side: switch instantly, run isolated sessions, see every account's usage. Single Rust binary.",
       "homepage": null,
       "language": "Rust",
-      "latest_release": "v0.2.15",
+      "latest_release": "v0.2.17",
       "name": "aas",
-      "pushed_at": "2026-12-28T03:53:09Z",
+      "pushed_at": "2026-12-29T05:22:13Z",
       "stars": 1,
       "topics": [
         "account-switcher",
@@ -166,6 +166,27 @@
         "usage-monitor"
       ],
       "url": "https://github.com/Open330/aas"
+    },
+    {
+      "created_at": "2026-02-19T05:00:37Z",
+      "description": "A modular toolkit for extending AI coding agents with skills, personas, and hooks.",
+      "homepage": "https://www.npmjs.com/package/@open330/agt",
+      "language": "Rust",
+      "latest_release": "v2026.12.29",
+      "name": "agt",
+      "pushed_at": "2026-12-28T17:17:20Z",
+      "stars": 1,
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "cli",
+        "codex-cli",
+        "developer-tools",
+        "hooks",
+        "personas",
+        "skills"
+      ],
+      "url": "https://github.com/Open330/agt"
     },
     {
       "created_at": "2026-07-08T01:05:45Z",
@@ -187,27 +208,6 @@
         "tmux"
       ],
       "url": "https://github.com/Open330/amux"
-    },
-    {
-      "created_at": "2026-02-19T05:00:37Z",
-      "description": "A modular toolkit for extending AI coding agents with skills, personas, and hooks.",
-      "homepage": "https://www.npmjs.com/package/@open330/agt",
-      "language": "Rust",
-      "latest_release": "v2026.10.1",
-      "name": "agt",
-      "pushed_at": "2026-11-02T16:12:09Z",
-      "stars": 1,
-      "topics": [
-        "ai-agents",
-        "claude-code",
-        "cli",
-        "codex-cli",
-        "developer-tools",
-        "hooks",
-        "personas",
-        "skills"
-      ],
-      "url": "https://github.com/Open330/agt"
     },
     {
       "created_at": "2026-07-15T10:03:55Z",
@@ -257,7 +257,7 @@
       "language": "Python",
       "latest_release": "v1.0.8",
       "name": "haejo",
-      "pushed_at": "2026-12-28T04:45:15Z",
+      "pushed_at": "2026-12-29T05:22:49Z",
       "stars": 0,
       "topics": [],
       "url": "https://github.com/Open330/haejo"
@@ -269,7 +269,7 @@
       "language": "TypeScript",
       "latest_release": null,
       "name": "somun",
-      "pushed_at": "2026-12-28T03:59:26Z",
+      "pushed_at": "2026-12-28T18:02:10Z",
       "stars": 0,
       "topics": [
         "build-in-public",
