@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T05:02:51Z",
+  "generated_at": "2026-12-31T05:07:07Z",
   "projects": [
     {
       "created_at": "2026-04-24T07:46:01Z",
@@ -8,7 +8,7 @@
       "language": "Rust",
       "latest_release": "v0.10.99",
       "name": "tend",
-      "pushed_at": "2026-12-30T00:35:15Z",
+      "pushed_at": "2026-12-30T14:45:54Z",
       "stars": 47,
       "topics": [
         "agent-monitoring",
@@ -149,7 +149,7 @@
       "language": "Rust",
       "latest_release": "v0.3.1",
       "name": "aas",
-      "pushed_at": "2026-12-30T00:06:55Z",
+      "pushed_at": "2026-12-30T16:42:45Z",
       "stars": 1,
       "topics": [
         "account-switcher",
@@ -257,7 +257,7 @@
       "language": "TypeScript",
       "latest_release": null,
       "name": "somun",
-      "pushed_at": "2026-12-29T18:36:56Z",
+      "pushed_at": "2026-12-30T14:26:59Z",
       "stars": 0,
       "topics": [
         "build-in-public",
